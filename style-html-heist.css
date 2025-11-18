@@ -1,0 +1,101 @@
+body {
+    font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    font-size: 1rem; 
+    line-height: 1.5;
+    color: #333; 
+}
+
+/* Main headline at the top */
+.container header h1 {
+    font-family: 'Times New Roman', Times, serif; 
+    color: #cac525;
+    margin-bottom: 0.25rem; 
+    font-size: 3rem;
+}
+
+/* Byline style */
+.container header .lead.text-muted {
+    font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif; 
+    font-style: normal;
+    color: #666 !important; 
+    font-size: 0.9rem; 
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    margin-bottom: 2rem;
+}
+
+/* Chapter Headline */
+section h2 {
+    font-family: 'Times New Roman', Times, serif; 
+    font-weight: normal; 
+    color: #000;
+    margin-top: 2rem;
+    margin-bottom: 1rem;
+    font-size: 1.8rem; 
+}
+
+
+.container p {
+    margin-bottom: 1.2rem;
+    color: #333; 
+    font-size: 1.05rem; 
+} 
+
+
+.figure-img {
+    box-shadow: none;
+    border: 1px solid #eee; 
+    display: block;
+    margin: 0 auto;
+    width: 100%; 
+    max-width: 800px; 
+    height: auto;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+
+.figure-caption {
+    font-size: 0.8rem; 
+    color: #666;
+    padding-top: 0.3rem;
+    padding-bottom: 0.5rem;
+    border-bottom: none; 
+    text-align: center; 
+}
+
+
+.row.text-center {
+    border: none; 
+    padding: 0;
+    margin-top: 3rem; 
+}
+
+.row.text-center .col-md-4 p {
+    font-size: 0.9rem; 
+    color: #555;
+}
+
+
+.hero-section {
+
+}
+
+
+footer { 
+    background-color: #222 !important; 
+    border-top: 3px solid #000000; 
+    color: #fff !important; 
+}
+
+
+footer p, 
+footer a {
+    color: #fff !important; 
+}
+
+footer a:hover {
+    color: #ddd !important; 
+}
